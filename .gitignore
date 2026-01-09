@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+.env
+
+# Data & outputs
+data/uploads/
+data/outputs/
+data/market_research_pdfs/
+database/
+chroma_db/
+
+# Files
+*.pdf
+*.xlsx
+*.db
+
+# OS
+.DS_Store
+Thumbs.db
